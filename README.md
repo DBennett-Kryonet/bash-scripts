@@ -15,7 +15,7 @@ Small Bash scripts for networking and Linux automation, written while studying f
 
 ## How to use
 
-1. Clone the repo: `git clone git@github.com:YOURUSERNAME/bash-scripts.git`
+1. Clone the repo: `git clone git@github.com:dbennett-kryonet/bash-scripts.git`
 2. Make a script runnable: `chmod +x scriptname.sh`
 3. Run it: `./scriptname.sh`
 
